@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UI Controls Demo</title>
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #2c3e50;
+    }
+    .example {
+      margin-top: 10px;
+      padding: 10px;
+      background: #f9f9f9;
+      border: 1px dashed #aaa;
+    }
+    img {
+      display: block;
+      max-width: 300px;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>UI Controls: Explanation and Examples</h1>
+
+  <!-- 1. Radiobutton -->
+  <section>
+    <h2>1. Radiobutton</h2>
+    <p>Radio buttons allow the user to select one option from a group of choices. 
+       Only one option can be active at the same time.</p>
+    <div class="example">
+      <label><input type="radio" name="gender" value="male"> Male</label><br>
+      <label><input type="radio" name="gender" value="female"> Female</label><br>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </div>
+    <p><b>Examples:</b> Choosing gender, selecting payment method, choosing delivery option.</p>
+  </section>
+
+  <!-- 2. Checkbox -->
+  <section>
+    <h2>2. Checkbox</h2>
+    <p>Checkboxes allow the user to select multiple options independently from a list.</p>
+    <div class="example">
+      <label><input type="checkbox"> Subscribe to newsletter</label><br>
+      <label><input type="checkbox"> Accept terms and conditions</label><br>
+      <label><input type="checkbox"> Receive promotional emails</label>
+    </div>
+    <p><b>Examples:</b> Choosing interests, selecting multiple toppings on pizza, accepting agreements.</p>
+  </section>
+
+  <!-- 3. Text Input -->
+  <section>
+    <h2>3. Text Input</h2>
+    <p>Text input fields allow the user to enter text, numbers, or passwords.</p>
+    <div class="example">
+      <input type="text" placeholder="Enter your name"><br><br>
+      <input type="email" placeholder="Enter your email"><br><br>
+      <input type="password" placeholder="Enter password">
+    </div>
+    <p><b>Examples:</b> Login forms, search boxes, entering contact information.</p>
+  </section>
+
+  <!-- 4. Tabs -->
+  <section>
+    <h2>4. Tabs</h2>
+    <p>Tabs let users switch between different views or sections of content within the same page.</p>
+    <div class="example">
+      <button onclick="showTab('tab1')">Tab 1</button>
+      <button onclick="showTab('tab2')">Tab 2</button>
+      <button onclick="showTab('tab3')">Tab 3</button>
+      <div id="tab1" class="tab">Content of Tab 1</div>
+      <div id="tab2" class="tab" style="display:none;">Content of Tab 2</div>
+      <div id="tab3" class="tab" style="display:none;">Content of Tab 3</div>
+    </div>
+    <p><b>Examples:</b> Browser tabs, profile/settings tabs, product detail tabs in shops.</p>
+  </section>
+
+  <!-- 5. Button -->
+  <section>
+    <h2>5. Button</h2>
+    <p>Buttons perform an action when clicked, such as submitting a form or opening a dialog.</p>
+    <div class="example">
+      <button>Submit</button>
+      <button>Cancel</button>
+      <button>Learn More</button>
+    </div>
+    <p><b>Examples:</b> Submit form, add to cart, start download.</p>
+  </section>
+
+  <!-- 6. Text Label -->
+  <section>
+    <h2>6. Text Label</h2>
+    <p>Labels provide information, instructions, or names for other UI controls.</p>
+    <div class="example">
+      <label for="username">Username:</label>
+      <input id="username" type="text"><br><br>
+      <label for="password">Password:</label>
+      <input id="password" type="password">
+    </div>
+    <p><b>Examples:</b> Form field labels, captions under images, instructions on screen.</p>
+  </section>
+
+  <!-- 7. Link -->
+  <section>
+    <h2>7. Link</h2>
+    <p>Links navigate the user to another page or section when clicked.</p>
+    <div class="example">
+      <a href="https://www.google.com" target="_blank">Go to Google</a><br>
+      <a href="#top">Back to top</a>
+    </div>
+    <p><b>Examples:</b> Website navigation, read more links, external references.</p>
+  </section>
+
+  <!-- 8. Tooltip -->
+  <section>
+    <h2>8. Tooltip</h2>
+    <p>Tooltips display helpful information when hovering over an element.</p>
+    <div class="example">
+      <button title="Click to submit the form">Submit</button>
+      <span title="This is your profile picture">👤 Profile</span>
+    </div>
+    <p><b>Examples:</b> Explaining icons, button hints, shortened info expansion.</p>
+  </section>
+
+  <!-- 9. Dropdown List -->
+  <section>
+    <h2>9. Dropdown List</h2>
+    <p>Dropdowns let the user choose one value from a list of options.</p>
+    <div class="example">
+      <select>
+        <option>Ukraine</option>
+        <option>USA</option>
+        <option>Germany</option>
+        <option>Japan</option>
+      </select>
+    </div>
+    <p><b>Examples:</b> Selecting country, choosing language, selecting category.</p>
+  </section>
+
+  <!-- 10. Data Grid -->
+  <section>
+    <h2>10. Data Grid</h2>
+    <p>A data grid displays structured data in rows and columns, often with sorting and filtering.</p>
+    <div class="example">
+      <table border="1" cellpadding="5">
+        <tr><th>ID</th><th>Name</th><th>Email</th></tr>
+        <tr><td>1</td><td>John Doe</td><td>john@example.com</td></tr>
+        <tr><td>2</td><td>Jane Smith</td><td>jane@example.com</td></tr>
+        <tr><td>3</td><td>Mike Johnson</td><td>mike@example.com</td></tr>
+      </table>
+    </div>
+    <p><b>Examples:</b> Excel-like tables, product listings, user management panels.</p>
+  </section>
+
+  <script>
+    function showTab(id) {
+      document.querySelectorAll('.tab').forEach(tab => tab.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
